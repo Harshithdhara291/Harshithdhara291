@@ -1,18 +1,42 @@
-<h1 align="center">Hi 👋, I'm Harshith Dharavasthu</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+# Hi, I'm Harshith Dharavasthu 👋
 
-- 👨‍💻 All of my projects are available at [https://harshithportfolio.netlify.app/](https://harshithportfolio.netlify.app/)
+**Software developer from India with nearly 3 years of experience.** My professional background is mainly frontend. I'm now building my backend, cloud and AI engineering skills.
 
-- 💬 Ask me about **Javascript, React**
+## Work experience
 
-- 📫 How to reach me **harshithdhara291@gmail.com**
+**Software Developer** · nearly 3 years
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/https://twitter.com/hdharavasthu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://twitter.com/hdharavasthu" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/harshithdharavasthu/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/harshithdharavasthu/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/haarshithh_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/haarshithh_" height="30" width="40" /></a>
-</p>
+- Build web applications professionally, mostly with **Angular** and **TypeScript**
+- Currently working with **Vue** and **NestJS**, and growing my experience in both
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+## What I'm building
+
+### AI Analytics Platform
+
+Upload a CSV or Excel file, ask a question in plain English, and get a chart, a table and a written answer.
+
+- The LLM never writes SQL. It produces a structured plan, which the backend validates and turns into safe, parameterized queries
+- Answers questions from uploaded documents with cited sources (RAG using pgvector)
+- Streams answers live with Server-Sent Events
+- JWT authentication with rotating refresh tokens, role-based access and rate limiting
+- Runs in Docker: API, web server and PostgreSQL
+
+**Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Prisma, pgvector, Docker
+
+## Tech
+
+| | |
+|---|---|
+| **Use at work** | Angular, TypeScript, JavaScript, Vue, NestJS |
+| **Use in projects** | React, Node.js, Express, PostgreSQL, Prisma, Tailwind CSS, Docker |
+| **Also know** | Python, FastAPI (basics) |
+
+## What I'm learning
+
+- **Now:** backend engineering, PostgreSQL, automated testing, RAG and LLM integration
+- **Next:** Redis, background jobs, system design, CI/CD
+- **Later:** event-driven architecture, microservices, cloud deployment, Kubernetes, AI agents
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/harshithdharavasthu/)
